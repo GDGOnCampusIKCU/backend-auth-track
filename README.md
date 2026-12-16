@@ -33,7 +33,9 @@ Teslim: repoda ilk commit'ler; README'de kendi cümlelerinle bir `curl -v` outpu
 
 Teslim: dört endpoint curl ile çalışıyor. README'de: salt neden gerekli, hash neden tersine çevrilemez, `HttpOnly` neyi engeller.
 
-### 2-4. Passport, Google ve JWT (ara teslim: 3 Ocak Pazar)
+### 2-4. Passport, Google ve JWT (ara teslim: 24 Ocak Pazar)
+
+> 28 Aralık - 11 Ocak arası final dönemi; bu aralıkta görev durur.
 
 - 1. aşamadaki flow'u `passport-local` ile yeniden yaz; library'nin senin yerine neyi yaptığını README'ye yaz
 - `passport-google-oauth20` ile Google login; OAuth 2.0 flow'unu adım adım bir diyagramla anlat (redirect, code, token)
@@ -41,7 +43,7 @@ Teslim: dört endpoint curl ile çalışıyor. README'de: salt neden gerekli, ha
 
 Teslim: README'de authentication ile authorization farkı, session ile JWT farkı, OAuth 2.0 ile OpenID Connect farkı.
 
-### Anlatım (Ocak'ın ilk haftası)
+### Anlatım (25-31 Ocak haftası)
 
 10-15 dakikada flow'u çiz, canlı demo yap, soruları cevapla.
 
