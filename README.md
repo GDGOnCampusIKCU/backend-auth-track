@@ -100,3 +100,4 @@ Hepsi ücretsiz ve resmî ya da yerleşik kaynaklar (linkler 16 Aralık 2026'da 
 | Kim | Repo | Başlangıç |
 |---|---|---|
 | Ata Özker Baran (@atazv) | https://github.com/atazv/auth-playground | 16 Aralık 2026 |
+| Hüseyin Efe Kaya (@HuseyinEfe23) | https://github.com/HuseyinEfe23/auth-playground | 20 Aralık 2026 |
